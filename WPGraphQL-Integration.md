@@ -20,7 +20,6 @@ query myQuery($ids: [ID!]!) {
       title
       cleanTitle
       url: uri
-      excerpt: excerptRawRaw
       date
       updatedAt: modified
       slug
@@ -33,12 +32,7 @@ query myQuery($ids: [ID!]!) {
         }
       }
       ... on Post {
-        tags {
-          nodes {
-            name
-            slug
-          }
-        }
+        excerpt: excerptRawRaw
         categories {
           nodes {
             id: databaseId
